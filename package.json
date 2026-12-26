@@ -21,8 +21,8 @@
   "dependencies": {
     "@chrisns/design": "https://codeload.github.com/chrisns/design/tar.gz/0c5d2ff75a448e092d2e53539d9f65591e3b79ea",
     "@fontsource-variable/fraunces": "6.0.0",
-    "@fontsource-variable/hanken-grotesk": "5.3.1",
-    "@fontsource-variable/jetbrains-mono": "5.3.1",
+    "@fontsource-variable/hanken-grotesk": "6.0.0",
+    "@fontsource-variable/jetbrains-mono": "6.0.0",
     "@mediapipe/tasks-vision": "1.5.0",
     "three": "0.188.0"
   },
